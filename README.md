@@ -77,7 +77,7 @@ You agree that statistics of a player does NOT mean how a player will perform in
 7. Change `World of Warships Location` to where you installed [World of Warships](http://worldofwarships.com/), it is usually the default value `C:\Games\World_of_Warships`. Click on `Validate` to make sure the location is correct.
 8. Select your `region`.
 9. Get an `Application ID` from [Wargaming Developer Room](https://developers.wargaming.net/) at your region.
-    * Create an application on [My Applications](https://developers.wargaming.net/applications/) page as an "**server**" application (Selecting the mobile app results in a limit of 10 requests/sec, which can cause a slowdown in retrieving app information or missing display data due to errors.) with your IP address in [Wargaming Developer Room](https://developers.wargaming.net/) at your region and copy the newly generated `Application ID`.
+    * Create an application on [My Applications](https://developers.wargaming.net/applications/) page as an "**server**" application (Selecting the mobile app results in a limit of 10 requests/sec, which can cause a slowdown in retrieving app information or missing display data due to errors.) with your IP address in [Wargaming Developer Room](https://developers.wargaming.net/) at your region, and then copy the newly generated `Application ID`.
     * Place `Application ID` you copied into `Application ID` textbox.
     * Click on `Validate` to make sure the `Application ID` you placed works.
 10. Click on `Save`. If everything goes through, the installation page will becomes an blank page.
